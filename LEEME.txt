@@ -1,0 +1,5 @@
+RADIO DESCUBRIDORA — versión 1
+Descomprime el ZIP. Sube index.html, style.css, script.js y las carpetas img y video a la raíz del repositorio (no subas la carpeta contenedora). Commit changes. Espera a que termine Pages.
+Galería: sube nuevas fotos a img/galeria. La web consulta la API pública de GitHub para detectar archivos; si falla o se supera su límite, usa las tres fotos iniciales definidas en script.js. Para una actualización garantizada, añade también los nombres al listado initial de script.js.
+Spotify: reproductores integrados. iVoox: enlaces externos, pendientes de validar reproductores oficiales. YouTube: enlace externo. Contacto: enlace institucional hasta disponer de correo autorizado.
+Antes de publicar, confirma los permisos de difusión de imágenes y vídeos de personas y de los logos. Los archivos del repositorio público son accesibles a terceros.
